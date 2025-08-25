@@ -1,6 +1,5 @@
-# 📊 Projeto 01 – Limpeza de dados de uma campanha de marketing bancário
+# 📊 Limpeza de dados de uma campanha de marketing bancário
 
-**🔗 Projeto completo:** [Limpeza de dados de uma campanha de marketing bancário](link_projeto) 
 **👤 LinkedIn:** [William Gesner](https://www.linkedin.com/in/william-gesner/)
 
 ---
@@ -46,4 +45,9 @@ Essa experiência prática consolidou meus conhecimentos iniciais em Python e ma
 👉 Mesmo sendo um projeto de entrada, ele demonstra a capacidade de aplicar boas práticas desde cedo, criando a base necessária para análises mais avançadas, pipelines de dados robustos e projetos de maior complexidade. 
 
 ---
+# cleaning-bank-marketing-campaign-data
+# cleaning-bank-marketing-campaign-data
+# cleaning-bank-marketing-campaign-data
+# cleaning-bank-marketing-campaign-data
+# cleaning-bank-marketing-campaign-data
 # cleaning-bank-marketing-campaign-data

@@ -49,8 +49,3 @@ client.to_csv("client.csv", index=False)
 campaing.to_csv("campaign.csv", index=False)
 economics.to_csv("economics.csv", index=False)
 
-# imprimir a coluna job e education
-# print(df.head())
-# print(df[["job", "credit_default","mortgage", "previous_outcome", "campaign_outcome", "last_contact_date"]].head(10))
-# print(df["campaign_outcome"].value_counts())
-# print(df["last_contact_date"].dtype)
