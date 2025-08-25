@@ -43,12 +43,3 @@ O projeto resultou em **três arquivos limpos, organizados e prontos para uso em
 Essa experiência prática consolidou meus conhecimentos iniciais em Python e manipulação de dados com Pandas, além de reforçar a importância da **qualidade dos dados em projetos reais**.  
 
 👉 Mesmo sendo um projeto de entrada, ele demonstra a capacidade de aplicar boas práticas desde cedo, criando a base necessária para análises mais avançadas, pipelines de dados robustos e projetos de maior complexidade. 
-
----
-# cleaning-bank-marketing-campaign-data
-# cleaning-bank-marketing-campaign-data
-# cleaning-bank-marketing-campaign-data
-# cleaning-bank-marketing-campaign-data
-# cleaning-bank-marketing-campaign-data
-# cleaning-bank-marketing-campaign-data
-# cleaning-bank-marketing-campaign-data
